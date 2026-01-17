@@ -22,7 +22,5 @@ data:
       - add_cloud_metadata:
       - add_host_metadata:
 
-    output.elasticsearch:
-      hosts: ['${ELASTICSEARCH_HOST}:${ELASTICSEARCH_PORT}']
-      username: ${ELASTICSEARCH_USERNAME}
-      password: ${ELASTICSEARCH_PASSWORD}
+    output.logstash:
+      hosts: ["logstash.logging.svc.cluster.local:5044"]
